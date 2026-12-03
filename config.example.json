@@ -1,0 +1,7 @@
+{
+  "_说明": "复制本文件为 config.json 后修改。config.json 不会上传到网上。",
+  "data_dir": "data",
+  "from_date": "2013-01-01",
+  "is_cn": "auto",
+  "items": ["activities", "resting_hr", "sleep", "steps", "weights"]
+}

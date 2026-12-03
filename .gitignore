@@ -1,0 +1,25 @@
+# 🔴 账号密码：绝不上网
+.env
+config.json
+
+# 🔴 你的数据：绝不上网
+data/
+*.db
+*.db.bak-*
+*.db.snapshot-*
+raw/
+
+# 本机通行证（通常在用户主目录，这里也挡一道）
+.garminconnect/
+.garminconnect_cn/
+*.token
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 系统文件
+.DS_Store
+Thumbs.db
